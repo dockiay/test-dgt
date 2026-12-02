@@ -44,20 +44,26 @@
       "id": "v2-vmp-0002",
       "tema": "vmp",
       "subtema": "alumbrado",
-      "enunciado": "¿Cuándo debe llevar encendido el alumbrado un vehículo de movilidad personal?",
+      "enunciado": "Circula de noche con un patinete eléctrico (vehículo de movilidad personal) por una calle bien iluminada. ¿Debe llevar encendido el alumbrado del patinete?",
       "opciones": {
-        "a": "Solo entre el ocaso y la salida del sol o cuando haya poca visibilidad.",
-        "b": "Solo cuando circule por una vía interurbana en la que le esté permitido.",
-        "c": "Siempre."
+        "a": "No, en una calle iluminada basta con que quien lo conduce lleve un elemento luminoso o reflectante.",
+        "b": "No, solo es obligatorio cuando la niebla o la lluvia reducen la visibilidad.",
+        "c": "Sí, debe llevarlo encendido."
       },
       "correcta": "c",
-      "explicacion": "Los vehículos de movilidad personal deben llevar el alumbrado encendido siempre, tanto de día como de noche.",
+      "explicacion": "Los vehículos de movilidad personal deben llevar el alumbrado encendido de noche. Llevarlo encendido también de día será obligatorio a partir del 1 de octubre de 2027.",
       "fuente": {
         "norma": "RGC",
         "articulo": "155.5",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
         "cita": "Los vehículos de movilidad personal deberán llevar siempre encendido el alumbrado.",
-        "version_consultada": "2026-06-26"
+        "version_consultada": "2026-06-26",
+        "cita_adicional": {
+          "norma": "RD 518/2026",
+          "articulo": "Disposición transitoria tercera",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+          "cita": "La utilización durante el día del alumbrado en los vehículos de movilidad personal se exigirá a partir de un año desde la fecha de entrada en vigor de este real decreto."
+        }
       },
       "origen": {
         "tipo": "video_clase",
@@ -66,8 +72,8 @@
       },
       "imagen": null,
       "estado": "verificada",
-      "verificado_el": "2026-11-24",
-      "notas_revision": "Corrige al vídeo: dice que de día solo será obligatorio a partir de 2027; el art. 155.5 del RGC consolidado ya exige llevarlo siempre encendido.",
+      "verificado_el": "2026-12-02",
+      "notas_revision": "02/12/2026: el vídeo tenía razón. El art. 155.5 del RGC dice «siempre», pero la disposición transitoria tercera del RD 518/2026 (en vigor el 1/10/2026) aplaza un año la obligación de día: hasta el 1/10/2027 solo es obligatorio de noche. Pregunta rehecha sobre la noche para que valga antes y después de esa fecha.",
       "materia": 8
     },
     {

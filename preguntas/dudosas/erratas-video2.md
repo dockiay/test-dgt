@@ -1,19 +1,17 @@
 # Erratas del vídeo «Nuevas normas DGT de octubre de 2026» (video2)
 
-He comparado con la norma oficial (BOE) y con el manual de la DGT las 15 frases del vídeo que no estaban claras. Resultado: **1 error**, 12 matices, 2 en las que el vídeo acierta, 0 consejos que no son norma y 0 que no se pueden confirmar.
+He comparado con la norma oficial (BOE) y con el manual de la DGT las 15 frases del vídeo que no estaban claras. Resultado: **0 errores**, 12 matices, 3 en las que el vídeo acierta, 0 consejos que no son norma y 0 que no se pueden confirmar.
 
 Si en el examen te preguntan por algo de la sección «El vídeo se equivoca», responde lo que pone aquí, no lo del vídeo.
 
 El minuto indica dónde lo dice el vídeo.
 
 
-## El vídeo se equivoca (1)
+## El vídeo se equivoca (0)
 
 Lo importante. Aquí el vídeo dice algo distinto a la norma.
 
-- **El vídeo (0:26):** Las luces del vehículo de movilidad personal son obligatorias de noche y solo a partir de 2027 lo serán también de día.  
-  **Lo correcto:** El alumbrado del VMP debe ir encendido siempre, de día y de noche. Lo que llega en 2027 tiene que ver con la certificación y el registro de los VMP (Reglamento General de Vehículos), no con el uso de las luces.  
-  _Fuente: Reglamento General de Circulación, art. 155.5._
+Ninguno: la luz del patinete de día, que se daba aquí como error, es correcta en el vídeo (ver «El vídeo acierta»).
 
 ## Hay que matizarlo (12)
 
@@ -56,10 +54,13 @@ Casi bien, pero con un detalle que puede caer en el examen.
   **Lo correcto:** En poblado pueden ir sin cinturón los conductores y pasajeros de vehículos en servicio de urgencia, pero también, en cualquier vía, quien efectúa la maniobra de marcha atrás o de estacionamiento y quien tiene certificado de exención por razones médicas graves o discapacidad.  
   _Fuente: Reglamento General de Circulación, art. 119.2._
 
-## El vídeo acierta (2)
+## El vídeo acierta (3)
 
 Parecía dudoso, pero la norma le da la razón.
 
+- **El vídeo (0:26):** Las luces del vehículo de movilidad personal son obligatorias de noche y solo a partir de 2027 lo serán también de día.  
+  **Lo correcto:** Correcto. El reglamento dice que el alumbrado del patinete va siempre encendido, pero el real decreto que lo introdujo aplaza un año la obligación de día: hasta el 1 de octubre de 2027 solo es obligatorio de noche. (Corregido el 2 de diciembre de 2026: antes aparecía aquí como error del vídeo.)  
+  _Fuente: Reglamento General de Circulación, art. 155.5, y Real Decreto 518/2026, disposición transitoria tercera._
 - **El vídeo (3:50):** Lo nuevo es que a los vehículos agrícolas lentos también se les puede adelantar pisando la línea continua, si es seguro.  
   **Lo correcto:** En un tramo con prohibición de adelantar se puede adelantar, ocupando el sentido contrario y tras comprobar que no hay peligro, a ciclos, ciclomotores, VMP, peatones, animales, vehículos de tracción animal y vehículos especiales agrícolas y sus conjuntos, cuando por su velocidad puedan ser adelantados sin riesgo.  
   _Fuente: Reglamento General de Circulación, art. 88.2._

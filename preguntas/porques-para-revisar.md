@@ -12460,10 +12460,10 @@ Respuesta: **Los claros y brillantes.**
 
 ## E-pas-0014
 
-¿En qué vías deben usar casco homologado los conductores y pasajeros de motocicletas y ciclomotores?  
+¿En qué vías deben usar casco los conductores y pasajeros de motocicletas y ciclomotores?  
 Respuesta: **En todo tipo de vías.**
 
-- ✔ Conductores y pasajeros de motocicletas, ciclomotores, vehículos de tres ruedas, cuadriciclos y quads deben usar casco homologado abrochado en todo tipo de vías (salvo vehículos con estructura de autoprotección y cinturón). _(RGC 118.1.a)_
+- ✔ Conductores y pasajeros de motocicletas, ciclomotores, vehículos de tres ruedas, cuadriciclos y quads deben usar casco abrochado en todo tipo de vías (salvo vehículos con estructura de autoprotección y cinturón). El casco debe ser homologado, aunque en ciclomotor se admite todavía uno solo certificado hasta el 1 de octubre de 2027. _(RGC 118.1.a)_
 - ✘ `xe-0105` Según el manual de la DGT, el casco reparte la fuerza del golpe por toda su superficie para que no se concentre en un solo punto de la cabeza. _(MANUAL_DGT Tema 5, El casco (p. 117))_
 - ✘ `xe-0103` Según el manual de la DGT, algunos cascos caducan a los pocos años y pueden perder propiedades si se pintan o se les colocan pegatinas. _(MANUAL_DGT Tema 5, El casco (p. 118))_
 
@@ -13198,12 +13198,12 @@ Respuesta: **15 años.**
 
 ## v2-vmp-0002
 
-¿Cuándo debe llevar encendido el alumbrado un vehículo de movilidad personal?  
-Respuesta: **Siempre.**
+Circula de noche con un patinete eléctrico (vehículo de movilidad personal) por una calle bien iluminada. ¿Debe llevar encendido el alumbrado del patinete?  
+Respuesta: **Sí, debe llevarlo encendido.**
 
-- ✔ Los vehículos de movilidad personal deben llevar el alumbrado encendido siempre, tanto de día como de noche. _(RGC 155.5)_
+- ✔ Los vehículos de movilidad personal deben llevar el alumbrado encendido de noche. Llevarlo encendido también de día será obligatorio a partir del 1 de octubre de 2027. _(RGC 155.5)_
 - ✘ `v2-vmp-0004` Quienes trabajan circulando en motocicleta, ciclomotor, bicicleta u otro ciclo o vehículo de movilidad personal deben usar chaleco reflectante de alta visibilidad cuando circulen en todo tipo de vías, sin limitarse a la noche. _(RGC 118.4)_
-- ✘ `xd-0090` Para evitar accidentes con motocicletas y ciclomotores, antes de cambiar de carril hay que comprobar que no circula ningún vehículo de dos ruedas. _(MANUAL_DGT Tema 16, Motocicletas y ciclomotores (p. 411))_
+- ✘ `B2-mv-0027` La marca de paso para ciclistas (dos líneas transversales discontinuas y paralelas) indica un paso en el que los vehículos que circulan por la calzada deben dejarles paso. _(RGC Anexo I.5.2 (Catálogo de marcas viales) 4.2)_
 
 ## v2-vmp-0003
 
@@ -13211,7 +13211,7 @@ Una persona que no circula por motivos profesionales conduce de noche un patinet
 Respuesta: **Un elemento luminoso o reflectante visible a 150 metros.**
 
 - ✔ Los conductores de vehículos de movilidad personal que circulen entre el ocaso y la salida del sol, o con condiciones que reduzcan sensiblemente la visibilidad, deben llevar al menos un elemento luminoso o reflectante visible a 150 metros como mínimo, en cualquier tipo de vía. _(RGC 118.3)_
-- ✘ `v2-vmp-0001` El Reglamento General de Circulación prohíbe conducir vehículos de movilidad personal a los menores de quince años. _(RGC 155.3)_
+- ✘ `v2-vmp-0002` Los vehículos de movilidad personal deben llevar el alumbrado encendido de noche. Llevarlo encendido también de día será obligatorio a partir del 1 de octubre de 2027. _(RGC 155.5)_
 - ✘ `A-dir-0008` En vías interurbanas, los ciclos y ciclomotores de dos ruedas, si no hay un carril acondicionado para el giro a la izquierda, deben situarse a la derecha, fuera de la calzada si es posible, e iniciar el giro desde allí. _(RGC 76.2)_
 
 ## v2-vmp-0004
@@ -13220,7 +13220,7 @@ Un repartidor que trabaja circulando en bicicleta o en patinete eléctrico, ¿cu
 Respuesta: **Siempre que trabaje circulando, en todo tipo de vías.**
 
 - ✔ Quienes trabajan circulando en motocicleta, ciclomotor, bicicleta u otro ciclo o vehículo de movilidad personal deben usar chaleco reflectante de alta visibilidad cuando circulen en todo tipo de vías, sin limitarse a la noche. _(RGC 118.4)_
-- ✘ `v2-vmp-0002` Los vehículos de movilidad personal deben llevar el alumbrado encendido siempre, tanto de día como de noche. _(RGC 155.5)_
+- ✘ `v2-vmp-0002` Los vehículos de movilidad personal deben llevar el alumbrado encendido de noche. Llevarlo encendido también de día será obligatorio a partir del 1 de octubre de 2027. _(RGC 155.5)_
 - ✘ `D-vul-0002` Los niños son más bajos que los adultos: ven menos tramo de carretera y los conductores los ven peor. Además prestan menos atención y no conocen las normas de tráfico. _(MANUAL_DGT Tema 16, Los niños (pág. 401))_
 
 ## v2-vmp-0005
@@ -13230,7 +13230,7 @@ Respuesta: **No; fuera de poblado solo puede usar vías ciclistas y otras vías 
 
 - ✔ Los vehículos de movilidad personal tienen prohibido circular por vías interurbanas, salvo que se trate de vías ciclistas, carriles bici, carriles bici protegidos, pistas bici, sendas ciclables y vías en las que esté prohibida la circulación de vehículos de motor, siempre que la señalización no lo prohíba. _(RGC 38.4.c)_
 - ✘ `v2-vmp-0004` Quienes trabajan circulando en motocicleta, ciclomotor, bicicleta u otro ciclo o vehículo de movilidad personal deben usar chaleco reflectante de alta visibilidad cuando circulen en todo tipo de vías, sin limitarse a la noche. _(RGC 118.4)_
-- ✘ `v2-vmp-0002` Los vehículos de movilidad personal deben llevar el alumbrado encendido siempre, tanto de día como de noche. _(RGC 155.5)_
+- ✘ `v2-vmp-0002` Los vehículos de movilidad personal deben llevar el alumbrado encendido de noche. Llevarlo encendido también de día será obligatorio a partir del 1 de octubre de 2027. _(RGC 155.5)_
 
 ## v2-moto-0001
 
@@ -14625,7 +14625,7 @@ Respuesta: **Una persona provista de un certificado de exención por razones mé
 
 - ✔ Las personas con un certificado de exención por razones médicas graves o discapacitadas pueden circular sin cinturón, y deben presentar el certificado cuando lo pida un agente. Ni los profesores de autoescuela ni los taxistas figuran entre las exenciones del Reglamento vigente. _(RGC 119.1.b)_
 - ✘ `xe-0089` El conductor y los ocupantes deben llevar el cinturón abrochado en vías urbanas e interurbanas; el artículo 119 vigente no incluye a los repartidores entre las exenciones. _(RGC 117.1)_
-- ✘ `E-pas-0014` Conductores y pasajeros de motocicletas, ciclomotores, vehículos de tres ruedas, cuadriciclos y quads deben usar casco homologado abrochado en todo tipo de vías (salvo vehículos con estructura de autoprotección y cinturón). _(RGC 118.1.a)_
+- ✘ `xe-0092` Los conductores que desarrollan su actividad profesional en motocicletas, ciclomotores, bicicletas o vehículos de movilidad personal deben usar chaleco reflectante de alta visibilidad en todo tipo de vías. _(RGC 118.4)_
 
 ## v5d-itv-0001
 

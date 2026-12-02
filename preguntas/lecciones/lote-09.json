@@ -148,12 +148,12 @@
     },
     {
       "id": "v2-vmp-0002",
-      "porque": "Para los vehículos de movilidad personal la norma no distingue entre día y noche ni entre tipos de vía: deben llevar siempre encendido el alumbrado.",
+      "porque": "De noche el patinete eléctrico tiene que llevar su alumbrado encendido, haya o no farolas. De día todavía no es obligatorio: se exigirá a partir del 1 de octubre de 2027.",
       "descartes": {
-        "a": "De noche o con poca visibilidad es cuando quien conduce el patinete debe llevar además un elemento luminoso o reflectante. El alumbrado del vehículo va encendido siempre, también de día.",
-        "b": "Los vehículos de movilidad personal solo pueden ir por vías interurbanas en casos concretos, como las vías ciclistas, y en todo caso la obligación del alumbrado no depende del tipo de vía: es siempre."
+        "a": "El elemento luminoso o reflectante que lleva de noche quien conduce el patinete se suma al alumbrado del vehículo; no lo sustituye.",
+        "b": "La niebla o la lluvia no son el único caso: de noche el alumbrado del patinete va encendido aunque la calle esté bien iluminada."
       },
-      "truco": "Patinete eléctrico: luz encendida siempre, de día y de noche.",
+      "truco": "Patinete de noche: luz encendida y, además, un elemento luminoso o reflectante en quien conduce. De día, luz obligatoria desde octubre de 2027.",
       "apoyos": [
         {
           "norma": "RGC",
@@ -166,7 +166,7 @@
           "cita": "Por vías interurbanas y por túneles urbanos, salvo que se trate de vías ciclistas,\ncarriles bici, carriles bici protegidos, pistas bici, sendas ciclables"
         }
       ],
-      "huella": "3b60f7a72760"
+      "huella": "15ec39d16d1f"
     },
     {
       "id": "v2-vmp-0004",

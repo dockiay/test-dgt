@@ -16652,20 +16652,26 @@
       "tema": "seguridad_pasiva",
       "subtema": "casco",
       "materia": 15,
-      "enunciado": "¿En qué vías deben usar casco homologado los conductores y pasajeros de motocicletas y ciclomotores?",
+      "enunciado": "¿En qué vías deben usar casco los conductores y pasajeros de motocicletas y ciclomotores?",
       "opciones": {
         "a": "Solo en vías interurbanas.",
         "b": "Solo en autopistas y autovías.",
         "c": "En todo tipo de vías."
       },
       "correcta": "c",
-      "explicacion": "Conductores y pasajeros de motocicletas, ciclomotores, vehículos de tres ruedas, cuadriciclos y quads deben usar casco homologado abrochado en todo tipo de vías (salvo vehículos con estructura de autoprotección y cinturón).",
+      "explicacion": "Conductores y pasajeros de motocicletas, ciclomotores, vehículos de tres ruedas, cuadriciclos y quads deben usar casco abrochado en todo tipo de vías (salvo vehículos con estructura de autoprotección y cinturón). El casco debe ser homologado, aunque en ciclomotor se admite todavía uno solo certificado hasta el 1 de octubre de 2027.",
       "fuente": {
         "norma": "RGC",
         "articulo": "118.1.a",
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
         "cita": "a) Cascos de protección homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de vías.",
-        "version_consultada": "2026-06-26"
+        "version_consultada": "2026-06-26",
+        "cita_adicional": {
+          "norma": "RD 518/2026",
+          "articulo": "Disposición transitoria primera",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+          "cita": "Los conductores y pasajeros de ciclomotores podrán seguir utilizando cascos de protección certificados durante el plazo de un año desde la fecha de entrada en vigor de este real decreto."
+        }
       },
       "origen": {
         "tipo": "video_clase",
@@ -16675,8 +16681,8 @@
       "imagen": null,
       "imagen_requerida": null,
       "estado": "verificada",
-      "verificado_el": "2026-11-24",
-      "notas_revision": ""
+      "verificado_el": "2026-12-02",
+      "notas_revision": "02/12/2026: quitado «homologado» del enunciado. La disposición transitoria primera del RD 518/2026 permite en ciclomotor casco solo certificado hasta el 1/10/2027."
     },
     {
       "id": "E-pas-0015",

@@ -288,7 +288,7 @@
     },
     {
       "id": "E-pas-0014",
-      "porque": "El casco homologado y bien abrochado es obligatorio para conductores y pasajeros de motos y ciclomotores en todo tipo de vías, en ciudad y fuera de ella. Solo se libran si el vehículo tiene estructura de autoprotección y cinturones, así consta en la tarjeta ITV y usan el cinturón.",
+      "porque": "El casco bien abrochado es obligatorio para conductores y pasajeros de motos y ciclomotores en todo tipo de vías, en ciudad y fuera de ella. Solo se libran si el vehículo tiene estructura de autoprotección y cinturones, así consta en la tarjeta ITV y usan el cinturón. En ciclomotor vale aún un casco solo certificado hasta el 1 de octubre de 2027.",
       "descartes": {
         "a": "Lo que solo se exige en vías interurbanas son los guantes, no el casco.",
         "b": "Ninguna norma limita el casco de moto a autopistas y autovías: es obligatorio en todo tipo de vías."
@@ -306,7 +306,7 @@
           "cita": "sus conductores y pasajeros quedarán exentos de utilizar el casco de protección, los guantes de protección y el calzado cerrado, viniendo obligados a usar el referido cinturón de seguridad cuando circulen en todo tipo de vías."
         }
       ],
-      "huella": "3253a6bb28ed"
+      "huella": "06c6c41adb56"
     },
     {
       "id": "E-pas-0015",

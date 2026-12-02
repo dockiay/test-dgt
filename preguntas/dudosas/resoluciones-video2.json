@@ -14,9 +14,9 @@
       "id": "v2-rev-0001",
       "afirmacion_del_video": "Las luces del vehículo de movilidad personal son obligatorias de noche y solo a partir de 2027 lo serán también de día.",
       "minuto": "0:26",
-      "veredicto": "error",
-      "lo_correcto": "El alumbrado del VMP debe ir encendido siempre, de día y de noche. Lo que llega en 2027 tiene que ver con la certificación y el registro de los VMP (Reglamento General de Vehículos), no con el uso de las luces.",
-      "fuente": "Reglamento General de Circulación, art. 155.5",
+      "veredicto": "correcta",
+      "lo_correcto": "Correcto. El art. 155.5 del Reglamento General de Circulación dice que el alumbrado del VMP va siempre encendido, pero el Real Decreto 518/2026, que lo introdujo, aplaza un año la obligación de día: hasta el 1 de octubre de 2027 solo es obligatorio de noche. (Corregido el 2 de diciembre de 2026: antes se daba como error del vídeo.)",
+      "fuente": "Reglamento General de Circulación, art. 155.5, y Real Decreto 518/2026, disposición transitoria tercera",
       "norma": "RGC",
       "cita": "Los vehículos de movilidad personal deberán llevar siempre encendido el alumbrado.",
       "preguntas_nuevas": [

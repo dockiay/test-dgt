@@ -1,6 +1,6 @@
 // Generado por tools/build_data.py. No editar a mano.
 window.BANCO = {
- "generado": "2026-11-25",
+ "generado": "2026-12-02",
  "normativa": {
   "RGC": {
    "ref": "BOE-A-2003-23514",
@@ -53564,25 +53564,31 @@ window.BANCO = {
    "tema": "seguridad_pasiva",
    "subtema": "casco",
    "materia": 15,
-   "enunciado": "¿En qué vías deben usar casco homologado los conductores y pasajeros de motocicletas y ciclomotores?",
+   "enunciado": "¿En qué vías deben usar casco los conductores y pasajeros de motocicletas y ciclomotores?",
    "opciones": {
     "a": "Solo en vías interurbanas.",
     "b": "Solo en autopistas y autovías.",
     "c": "En todo tipo de vías."
    },
    "correcta": "c",
-   "explicacion": "Conductores y pasajeros de motocicletas, ciclomotores, vehículos de tres ruedas, cuadriciclos y quads deben usar casco homologado abrochado en todo tipo de vías (salvo vehículos con estructura de autoprotección y cinturón).",
+   "explicacion": "Conductores y pasajeros de motocicletas, ciclomotores, vehículos de tres ruedas, cuadriciclos y quads deben usar casco abrochado en todo tipo de vías (salvo vehículos con estructura de autoprotección y cinturón). El casco debe ser homologado, aunque en ciclomotor se admite todavía uno solo certificado hasta el 1 de octubre de 2027.",
    "fuente": {
     "norma": "RGC",
     "articulo": "118.1.a",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
     "cita": "a) Cascos de protección homologados conforme al Reglamento UNECE R22, adecuadamente abrochados, cuando circulen en todo tipo de vías.",
-    "version_consultada": "2026-06-26"
+    "version_consultada": "2026-06-26",
+    "cita_adicional": {
+     "norma": "RD 518/2026",
+     "articulo": "Disposición transitoria primera",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+     "cita": "Los conductores y pasajeros de ciclomotores podrán seguir utilizando cascos de protección certificados durante el plazo de un año desde la fecha de entrada en vigor de este real decreto."
+    }
    },
    "imagen": null,
-   "verificado_el": "2026-11-24",
+   "verificado_el": "2026-12-02",
    "leccion": {
-    "porque": "El casco homologado y bien abrochado es obligatorio para conductores y pasajeros de motos y ciclomotores en todo tipo de vías, en ciudad y fuera de ella. Solo se libran si el vehículo tiene estructura de autoprotección y cinturones, así consta en la tarjeta ITV y usan el cinturón.",
+    "porque": "El casco bien abrochado es obligatorio para conductores y pasajeros de motos y ciclomotores en todo tipo de vías, en ciudad y fuera de ella. Solo se libran si el vehículo tiene estructura de autoprotección y cinturones, así consta en la tarjeta ITV y usan el cinturón. En ciclomotor vale aún un casco solo certificado hasta el 1 de octubre de 2027.",
     "descartes": {
      "a": "Lo que solo se exige en vías interurbanas son los guantes, no el casco.",
      "b": "Ninguna norma limita el casco de moto a autopistas y autovías: es obligatorio en todo tipo de vías."
@@ -56663,30 +56669,36 @@ window.BANCO = {
    "tema": "vmp",
    "subtema": "alumbrado",
    "materia": 8,
-   "enunciado": "¿Cuándo debe llevar encendido el alumbrado un vehículo de movilidad personal?",
+   "enunciado": "Circula de noche con un patinete eléctrico (vehículo de movilidad personal) por una calle bien iluminada. ¿Debe llevar encendido el alumbrado del patinete?",
    "opciones": {
-    "a": "Solo entre el ocaso y la salida del sol o cuando haya poca visibilidad.",
-    "b": "Solo cuando circule por una vía interurbana en la que le esté permitido.",
-    "c": "Siempre."
+    "a": "No, en una calle iluminada basta con que quien lo conduce lleve un elemento luminoso o reflectante.",
+    "b": "No, solo es obligatorio cuando la niebla o la lluvia reducen la visibilidad.",
+    "c": "Sí, debe llevarlo encendido."
    },
    "correcta": "c",
-   "explicacion": "Los vehículos de movilidad personal deben llevar el alumbrado encendido siempre, tanto de día como de noche.",
+   "explicacion": "Los vehículos de movilidad personal deben llevar el alumbrado encendido de noche. Llevarlo encendido también de día será obligatorio a partir del 1 de octubre de 2027.",
    "fuente": {
     "norma": "RGC",
     "articulo": "155.5",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
     "cita": "Los vehículos de movilidad personal deberán llevar siempre encendido el alumbrado.",
-    "version_consultada": "2026-06-26"
+    "version_consultada": "2026-06-26",
+    "cita_adicional": {
+     "norma": "RD 518/2026",
+     "articulo": "Disposición transitoria tercera",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+     "cita": "La utilización durante el día del alumbrado en los vehículos de movilidad personal se exigirá a partir de un año desde la fecha de entrada en vigor de este real decreto."
+    }
    },
    "imagen": null,
-   "verificado_el": "2026-11-24",
+   "verificado_el": "2026-12-02",
    "leccion": {
-    "porque": "Para los vehículos de movilidad personal la norma no distingue entre día y noche ni entre tipos de vía: deben llevar siempre encendido el alumbrado.",
+    "porque": "De noche el patinete eléctrico tiene que llevar su alumbrado encendido, haya o no farolas. De día todavía no es obligatorio: se exigirá a partir del 1 de octubre de 2027.",
     "descartes": {
-     "a": "De noche o con poca visibilidad es cuando quien conduce el patinete debe llevar además un elemento luminoso o reflectante. El alumbrado del vehículo va encendido siempre, también de día.",
-     "b": "Los vehículos de movilidad personal solo pueden ir por vías interurbanas en casos concretos, como las vías ciclistas, y en todo caso la obligación del alumbrado no depende del tipo de vía: es siempre."
+     "a": "El elemento luminoso o reflectante que lleva de noche quien conduce el patinete se suma al alumbrado del vehículo; no lo sustituye.",
+     "b": "La niebla o la lluvia no son el único caso: de noche el alumbrado del patinete va encendido aunque la calle esté bien iluminada."
     },
-    "truco": "Patinete eléctrico: luz encendida siempre, de día y de noche.",
+    "truco": "Patinete de noche: luz encendida y, además, un elemento luminoso o reflectante en quien conduce. De día, luz obligatoria desde octubre de 2027.",
     "apoyos": [
      {
       "norma": "RGC",
